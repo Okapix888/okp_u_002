@@ -533,6 +533,13 @@
             bindings = <&tog 6>;
             key-positions = <26 28>;
         };
+
+        cb_os_vu {
+            bindings = <&mc_os_da>;
+            key-positions = <39 11>;
+            timeout-ms = <80>;
+            layers = <0>;
+        };
     };
 
     behaviors {
