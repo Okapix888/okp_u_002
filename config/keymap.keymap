@@ -535,7 +535,7 @@
         };
 
         cb_os_vu {
-            bindings = <&mc_os_da>;
+            bindings = <&mc_os_vu>;
             key-positions = <39 11>;
             timeout-ms = <80>;
             layers = <0>;
@@ -1397,6 +1397,15 @@
             #binding-cells = <0>;
             bindings = <&kp LANGUAGE_2 &kp LS(SPACE)>;
             label = "MC_SHIFTSPACE";
+        };
+
+        mc_os_vu: mc_os_vu {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp V &kp U>;
+            label = "MC_OS_VU";
+            wait-ms = <0>;
+            tap-ms = <0>;
         };
     };
 
