@@ -542,7 +542,7 @@
         };
 
         cb_f12 {
-            bindings = <&kp F12>;
+            bindings = <&kp F2>;
             key-positions = <17 18>;
         };
     };
