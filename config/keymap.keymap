@@ -540,6 +540,11 @@
             timeout-ms = <80>;
             layers = <0>;
         };
+
+        cb_f12 {
+            bindings = <&kp F12>;
+            key-positions = <17 18>;
+        };
     };
 
     behaviors {
