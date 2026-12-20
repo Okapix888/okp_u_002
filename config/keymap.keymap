@@ -526,12 +526,12 @@
 
         cb_space {
             bindings = <&kp SPACE>;
-            key-positions = <36 39>;
+            key-positions = <13 14>;
         };
 
         cb_toggle_remo {
             bindings = <&tog 6>;
-            key-positions = <13 14>;
+            key-positions = <26 28>;
         };
 
         cb_os_vu {
