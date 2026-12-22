@@ -25,42 +25,42 @@
 
         cb_os_e {
             bindings = <&kp E>;
-            key-positions = <1 36>;
+            key-positions = <1 37>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_a {
             bindings = <&kp A>;
-            key-positions = <12 36>;
+            key-positions = <12 37>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_na {
             bindings = <&mc_os_na>;
-            key-positions = <36 13>;
+            key-positions = <13 37>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_ni {
             bindings = <&mc_os_ni>;
-            key-positions = <7 39>;
+            key-positions = <7 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_nu {
             bindings = <&mc_os_nu>;
-            key-positions = <39 28>;
+            key-positions = <28 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_no {
             bindings = <&mc_os_no>;
-            key-positions = <19 39>;
+            key-positions = <19 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
@@ -74,110 +74,110 @@
 
         cb_os_ma {
             bindings = <&mc_os_ma>;
-            key-positions = <9 39>;
+            key-positions = <9 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_mi {
             bindings = <&mc_os_mi>;
-            key-positions = <39 17>;
+            key-positions = <17 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_mu {
             bindings = <&mc_os_mu>;
-            key-positions = <39 30>;
+            key-positions = <30 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_mo {
             bindings = <&mc_os_mo>;
-            key-positions = <15 36>;
+            key-positions = <15 37>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_ya {
             bindings = <&mc_os_ya>;
-            key-positions = <25 36>;
+            key-positions = <25 37>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_yu {
             bindings = <&mc_os_yu>;
-            key-positions = <39 29>;
+            key-positions = <29 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_yo {
             bindings = <&mc_os_yo>;
-            key-positions = <39 6>;
+            key-positions = <6 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_wa {
             bindings = <&mc_os_wa>;
-            key-positions = <39 31>;
+            key-positions = <31 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_wo {
             bindings = <&mc_os_wo>;
-            key-positions = <11 36>;
+            key-positions = <11 37>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_ri {
             bindings = <&mc_os_ri>;
-            key-positions = <2 36>;
+            key-positions = <2 37>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_ru {
             bindings = <&mc_os_ru>;
-            key-positions = <39 8>;
+            key-positions = <8 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_re {
             bindings = <&mc_os_re>;
-            key-positions = <4 36>;
+            key-positions = <4 37>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_ro {
             bindings = <&mc_os_ro>;
-            key-positions = <24 36>;
+            key-positions = <24 37>;
             timeout-ms = <80>;
         };
 
         cb_os_xa {
             bindings = <&mc_os_xa>;
-            key-positions = <0 36>;
+            key-positions = <0 37>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_xi {
             bindings = <&mc_os_xi>;
-            key-positions = <36 26>;
+            key-positions = <26 37>;
             timeout-ms = <80>;
         };
 
         cb_os_xu {
             bindings = <&mc_os_xu>;
-            key-positions = <22 36>;
+            key-positions = <22 37>;
             layers = <0>;
             timeout-ms = <80>;
         };
@@ -190,214 +190,214 @@
 
         cb_os_xo {
             bindings = <&mc_os_xo>;
-            key-positions = <32 39>;
+            key-positions = <32 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_xya {
             bindings = <&mc_os_xya>;
-            key-positions = <3 36>;
+            key-positions = <3 37>;
             timeout-ms = <80>;
         };
 
         cb_os_xyu {
             bindings = <&mc_os_xyu>;
-            key-positions = <14 36>;
+            key-positions = <14 37>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_xyo {
             bindings = <&mc_os_xyo>;
-            key-positions = <20 39>;
+            key-positions = <20 38>;
             timeout-ms = <80>;
         };
 
         cb_os_pa {
             bindings = <&mc_os_pa>;
-            key-positions = <6 36>;
+            key-positions = <6 37>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_pi {
             bindings = <&mc_os_pi>;
-            key-positions = <10 36>;
+            key-positions = <10 37>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_pu {
             bindings = <&mc_os_pu>;
-            key-positions = <36 28>;
+            key-positions = <28 37>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_pe {
             bindings = <&mc_os_pe>;
-            key-positions = <30 36>;
+            key-positions = <30 37>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_po {
             bindings = <&mc_os_po>;
-            key-positions = <20 36>;
+            key-positions = <20 37>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_ga {
             bindings = <&mc_os_ga>;
-            key-positions = <1 39>;
+            key-positions = <1 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_gi {
             bindings = <&mc_os_gi>;
-            key-positions = <19 36>;
+            key-positions = <19 37>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_gu {
             bindings = <&mc_os_gu>;
-            key-positions = <8 36>;
+            key-positions = <8 37>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_ge {
             bindings = <&mc_os_ge>;
-            key-positions = <14 39>;
+            key-positions = <14 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_go {
             bindings = <&mc_os_go>;
-            key-positions = <3 39>;
+            key-positions = <3 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_za {
             bindings = <&mc_os_za>;
-            key-positions = <39 4>;
+            key-positions = <4 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_zi {
             bindings = <&mc_os_zi>;
-            key-positions = <12 39>;
+            key-positions = <12 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_zu {
             bindings = <&mc_os_zu>;
-            key-positions = <24 39>;
+            key-positions = <24 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_ze {
             bindings = <&mc_os_ze>;
-            key-positions = <15 39>;
+            key-positions = <15 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_zo {
             bindings = <&mc_os_zo>;
-            key-positions = <29 36>;
+            key-positions = <29 37>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_da {
             bindings = <&mc_os_da>;
-            key-positions = <2 39>;
+            key-positions = <2 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_di {
             bindings = <&mc_os_di>;
-            key-positions = <36 7>;
+            key-positions = <7 37>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_du {
             bindings = <&mc_os_du>;
-            key-positions = <36 9>;
+            key-positions = <9 37>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_de {
             bindings = <&mc_os_de>;
-            key-positions = <13 39>;
+            key-positions = <13 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_do {
             bindings = <&mc_os_do>;
-            key-positions = <18 36>;
+            key-positions = <18 37>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_ba {
             bindings = <&mc_os_ba>;
-            key-positions = <36 17>;
+            key-positions = <17 37>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_bi {
             bindings = <&mc_os_bi>;
-            key-positions = <23 39>;
+            key-positions = <23 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_bu {
             bindings = <&mc_os_bu>;
-            key-positions = <25 39>;
+            key-positions = <25 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_be {
             bindings = <&mc_os_be>;
-            key-positions = <26 39>;
+            key-positions = <26 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_bo {
             bindings = <&mc_os_bo>;
-            key-positions = <31 36>;
+            key-positions = <31 37>;
             layers = <0>;
             timeout-ms = <80>;
         };
 
         cb_os_chouon {
             bindings = <&kp MINUS>;
-            key-positions = <23 36>;
+            key-positions = <23 37>;
             timeout-ms = <80>;
         };
 
         cb_os_xtu {
             bindings = <&mc_os_xtu>;
-            key-positions = <21 39>;
+            key-positions = <21 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
@@ -479,37 +479,37 @@
 
         cb_enter {
             bindings = <&kp ENTER>;
-            key-positions = <18 19>;
+            key-positions = <7 8>;
         };
 
         cb_tab {
             bindings = <&kp TAB>;
-            key-positions = <13 12>;
+            key-positions = <13 14>;
         };
 
         cb_os_nu2 {
             bindings = <&mc_os_nu>;
-            key-positions = <39 29 30>;
+            key-positions = <29 30 38>;
             timeout-ms = <80>;
             layers = <0>;
         };
 
         cb_os_xi2 {
             bindings = <&mc_os_xi>;
-            key-positions = <36 24 25>;
+            key-positions = <24 25 37>;
             timeout-ms = <80>;
         };
 
         cb_os_pu2 {
             bindings = <&mc_os_pu>;
-            key-positions = <36 29 30>;
+            key-positions = <29 30 37>;
             timeout-ms = <80>;
             layers = <0>;
         };
 
         cb_os_be2 {
             bindings = <&mc_os_be>;
-            key-positions = <39 24 25>;
+            key-positions = <24 25 38>;
             timeout-ms = <80>;
             layers = <0>;
         };
@@ -526,7 +526,7 @@
 
         cb_space {
             bindings = <&kp SPACE>;
-            key-positions = <13 14>;
+            key-positions = <19 18>;
         };
 
         cb_toggle_remo {
@@ -536,7 +536,7 @@
 
         cb_os_vu {
             bindings = <&mc_os_vu>;
-            key-positions = <39 11>;
+            key-positions = <11 38>;
             timeout-ms = <80>;
             layers = <0>;
         };
@@ -1419,19 +1419,19 @@
 
         SumShift {
             bindings = <
-&kp PERIOD                               &mc_os_ka  &mc_os_ta                   &mc_os_ko  &mc_os_sa              &none       &mc_os_ra    &mc_os_ti  &mc_os_ku  &mc_os_tu     &kp COMMA
-&myholdtap_lowspeed LEFT_SHIFT U         &mc_os_si  &mc_os_te                   &mc_os_ke  &mc_os_se              &kp C_MUTE  &mc_os_ha    &mc_os_to  &mc_os_ki  &kp I         &myHoldTapNN LEFT_SHIFT 0
-&myholdtap_lowspeed LEFT_CONTROL PERIOD  &mc_os_hi  &mc_os_su                   &mc_os_hu  &mc_os_he              &kp F4      &mc_os_me    &mc_os_so  &mc_os_ne  &mc_os_ho     &myholdtap1 LEFT_CONTROL SLASH
-&mylt_lowspeed 5 TAB                     &kp LG(L)  &my_LtZenHan (5) LA(TILDE)  &none      &lt 4 INTERNATIONAL_5              &lt 3 SPACE  &none      &mo 1      &kp LEFT_GUI  &myholdtap_lowspeed LEFT_ALT ENTER
+&kp PERIOD                               &mc_os_ka  &mc_os_ta                   &mc_os_ko  &mc_os_sa            &none       &mc_os_ra    &mc_os_ti  &mc_os_ku  &mc_os_tu     &kp COMMA
+&myholdtap_lowspeed LEFT_SHIFT U         &mc_os_si  &mc_os_te                   &mc_os_ke  &mc_os_se            &kp C_MUTE  &mc_os_ha    &mc_os_to  &mc_os_ki  &kp I         &myHoldTapNN LEFT_SHIFT 0
+&myholdtap_lowspeed LEFT_CONTROL PERIOD  &mc_os_hi  &mc_os_su                   &mc_os_hu  &mc_os_he            &kp F4      &mc_os_me    &mc_os_so  &mc_os_ne  &mc_os_ho     &myholdtap1 LEFT_CONTROL SLASH
+&mylt_lowspeed 5 TAB                     &kp LG(L)  &my_LtZenHan (5) LA(TILDE)  &mo 4      &kp INTERNATIONAL_5              &lt 3 SPACE  &mo 3      &mo 1      &kp LEFT_GUI  &myholdtap_lowspeed LEFT_ALT ENTER
             >;
         };
 
         ank {
             bindings = <
-&kp Q                               &kp W   &kp E                       &kp R  &kp T        &none   &kp Y        &kp U  &kp I      &kp O       &kp P
-&myholdtap_lowspeed LEFT_SHIFT A    &kp S   &kp D                       &kp F  &kp G        &trans  &kp H        &kp J  &kp K      &kp L       &myholdtap1 LEFT_SHIFT MINUS
-&myholdtap_lowspeed LEFT_CONTROL Z  &kp X   &kp C                       &kp V  &kp B        &trans  &kp N        &kp M  &kp COMMA  &kp PERIOD  &myholdtap1 LEFT_CONTROL QUESTION
-&mylt_lowspeed 5 TAB                &trans  &my_LtZenHan (5) LA(TILDE)  &kp B  &lt 4 SPACE          &lt 3 SPACE  &kp N  &kp GRAVE  &trans      &mt LEFT_ALT ENTER
+&kp Q                               &kp W   &kp E                       &kp R  &kp T  &none   &kp Y  &kp U  &kp I      &kp O       &kp P
+&myholdtap_lowspeed LEFT_SHIFT A    &kp S   &kp D                       &kp F  &kp G  &trans  &kp H  &kp J  &kp K      &kp L       &myholdtap1 LEFT_SHIFT MINUS
+&myholdtap_lowspeed LEFT_CONTROL Z  &kp X   &kp C                       &kp V  &kp B  &trans  &kp N  &kp M  &kp COMMA  &kp PERIOD  &myholdtap1 LEFT_CONTROL QUESTION
+&mylt_lowspeed 5 TAB                &trans  &my_LtZenHan (5) LA(TILDE)  &mo 4  &kp B          &kp N  &mo 3  &kp GRAVE  &trans      &mt LEFT_ALT ENTER
             >;
         };
 
@@ -1455,10 +1455,10 @@
 
         number {
             bindings = <
-&myTapDanceQuote                       &kp LS(NUMBER_2)  &myKakkoHiraku    &myKakkoTojiru    &kp EQUAL         &kp NUMBER_3  &kp LS(SEMICOLON)        &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp INT_YEN
-&myholdtap1 (LEFT_SHIFT) LS(NUMBER_3)  &kp LS(NUMBER_4)  &mkp RCLK         &mkp LCLK         &kp LS(NUMBER_5)  &trans        &kp MINUS                &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp LS(SINGLE_QUOTE)
-&myholdtap1 (LEFT_CONTROL) LS(INT1)    &kp SEMI          &kp SINGLE_QUOTE  &kp LEFT_BRACKET  &kp LS(NUMBER_6)  &trans        &kp LS(INTERNATIONAL_3)  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp SLASH
-&lt 5 TAB                              &trans            &none             &none             &none                           &kp LS(MINUS)            &kp NUMBER_0  &kp PERIOD    &trans        &mt RIGHT_ALT ENTER
+&myTapDanceQuote                       &kp LS(NUMBER_2)  &myKakkoHiraku    &myKakkoTojiru    &kp EQUAL         &kp NUMBER_3  &kp LS(SEMICOLON)        &kp NUMBER_7    &kp NUMBER_8  &kp NUMBER_9  &kp INT_YEN
+&myholdtap1 (LEFT_SHIFT) LS(NUMBER_3)  &kp LS(NUMBER_4)  &mkp RCLK         &mkp LCLK         &kp LS(NUMBER_5)  &trans        &kp MINUS                &kp NUMBER_4    &kp NUMBER_5  &kp NUMBER_6  &kp LS(SINGLE_QUOTE)
+&myholdtap1 (LEFT_CONTROL) LS(INT1)    &kp SEMI          &kp SINGLE_QUOTE  &kp LEFT_BRACKET  &kp LS(NUMBER_6)  &trans        &kp LS(INTERNATIONAL_3)  &kp NUMBER_1    &kp NUMBER_2  &kp NUMBER_3  &kp SLASH
+&lt 5 TAB                              &trans            &none             &none             &none                           &kp LS(MINUS)            &lt 5 NUMBER_0  &kp PERIOD    &trans        &mt RIGHT_ALT ENTER
             >;
         };
 
