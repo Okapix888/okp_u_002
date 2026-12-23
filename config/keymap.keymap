@@ -67,7 +67,7 @@
 
         cb_os_o {
             bindings = <&kp O>;
-            key-positions = <18 39>;
+            key-positions = <18 38>;
             layers = <0>;
             timeout-ms = <80>;
         };
@@ -184,7 +184,7 @@
 
         cb_os_xe {
             bindings = <&mc_os_xe>;
-            key-positions = <10 39>;
+            key-positions = <10 38>;
             timeout-ms = <80>;
         };
 
